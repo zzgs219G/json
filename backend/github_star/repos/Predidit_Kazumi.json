@@ -2,6 +2,63 @@
   "nameWithOwner": "Predidit/Kazumi",
   "releases": [
     {
+      "tagName": "2.5.0",
+      "publishedAt": "2026-12-13T11:51:25Z",
+      "assets": [
+        {
+          "name": "Kazumi_android_2.5.0.apk",
+          "size": 32862444,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_android_2.5.0.apk"
+        },
+        {
+          "name": "Kazumi_ios_2.5.0_no_sign.ipa",
+          "size": 30666036,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_ios_2.5.0_no_sign.ipa"
+        },
+        {
+          "name": "Kazumi_linux_2.5.0_amd64.deb",
+          "size": 36735474,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_linux_2.5.0_amd64.deb"
+        },
+        {
+          "name": "Kazumi_linux_2.5.0_amd64.tar.gz",
+          "size": 45067274,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_linux_2.5.0_amd64.tar.gz"
+        },
+        {
+          "name": "Kazumi_linux_2.5.0_arm64.deb",
+          "size": 35262496,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_linux_2.5.0_arm64.deb"
+        },
+        {
+          "name": "Kazumi_linux_2.5.0_arm64.tar.gz",
+          "size": 43177422,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_linux_2.5.0_arm64.tar.gz"
+        },
+        {
+          "name": "Kazumi_macos_2.5.0.dmg",
+          "size": 56409985,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_macos_2.5.0.dmg"
+        },
+        {
+          "name": "Kazumi_windows_2.5.0.msix",
+          "size": 48167362,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_windows_2.5.0.msix"
+        },
+        {
+          "name": "Kazumi_windows_2.5.0.zip",
+          "size": 43342053,
+          "url": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_windows_2.5.0.zip"
+        },
+        {
+          "name": "Source Code (2.5.0).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/Predidit/Kazumi/zipball/2.5.0",
+          "isSource": true
+        }
+      ]
+    },
+    {
       "tagName": "2.4.9",
       "publishedAt": "2026-12-07T13:44:44Z",
       "assets": [
@@ -225,63 +282,6 @@
           "name": "Source Code (2.4.6).zip",
           "size": 0,
           "url": "https://api.github.com/repos/Predidit/Kazumi/zipball/2.4.6",
-          "isSource": true
-        }
-      ]
-    },
-    {
-      "tagName": "2.4.5",
-      "publishedAt": "2026-11-21T05:56:21Z",
-      "assets": [
-        {
-          "name": "Kazumi_android_2.4.5.apk",
-          "size": 32550990,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_android_2.4.5.apk"
-        },
-        {
-          "name": "Kazumi_ios_2.4.5_no_sign.ipa",
-          "size": 30370674,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_ios_2.4.5_no_sign.ipa"
-        },
-        {
-          "name": "Kazumi_linux_2.4.5_amd64.deb",
-          "size": 35628176,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_linux_2.4.5_amd64.deb"
-        },
-        {
-          "name": "Kazumi_linux_2.4.5_amd64.tar.gz",
-          "size": 43712805,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_linux_2.4.5_amd64.tar.gz"
-        },
-        {
-          "name": "Kazumi_linux_2.4.5_arm64.deb",
-          "size": 34117902,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_linux_2.4.5_arm64.deb"
-        },
-        {
-          "name": "Kazumi_linux_2.4.5_arm64.tar.gz",
-          "size": 41774359,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_linux_2.4.5_arm64.tar.gz"
-        },
-        {
-          "name": "Kazumi_macos_2.4.5.dmg",
-          "size": 55815299,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_macos_2.4.5.dmg"
-        },
-        {
-          "name": "Kazumi_windows_2.4.5.msix",
-          "size": 47903994,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_windows_2.4.5.msix"
-        },
-        {
-          "name": "Kazumi_windows_2.4.5.zip",
-          "size": 43065236,
-          "url": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_windows_2.4.5.zip"
-        },
-        {
-          "name": "Source Code (2.4.5).zip",
-          "size": 0,
-          "url": "https://api.github.com/repos/Predidit/Kazumi/zipball/2.4.5",
           "isSource": true
         }
       ]
