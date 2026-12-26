@@ -1,65 +1,35 @@
 {
   "listName": "移动端开发",
   "listId": "UL_kwDODDK6tM4AjL9B",
-  "updatedAt": "2026-12-26T06:25:29.616156+08:00",
+  "updatedAt": "2026-12-27T01:53:45.060942+08:00",
   "repos": [
-    {
-      "nameWithOwner": "Hope2333/opencode-termux",
-      "repoUrl": "https://github.com/Hope2333/opencode-termux",
-      "description": "OpenCode on Termux: native bionic builds (v2 mainline) + v1 maintenance line",
-      "stargazerCount": 372,
-      "forkCount": 58,
-      "primaryLanguage": {
-        "name": "Shell",
-        "color": "#89e051"
-      },
-      "pushedAt": "2026-11-29T02:16:32Z",
-      "updatedAt": "2026-12-25T15:21:52Z",
-      "createdAt": "2026-02-17T18:13:31Z",
-      "releaseJsonPath": "repos/Hope2333_opencode-termux.json"
-    },
     {
       "nameWithOwner": "AndroidCSIDE/ACSIDE",
       "repoUrl": "https://github.com/AndroidCSIDE/ACSIDE",
       "description": "AndroidCS IDE is a full-featured development environment designed for creating and managing all types of Android projects directly on-device or on lightweight systems. It provides a powerful yet efficient workflow for developers who want a complete Android development experience without the heavy requirements of traditional IDEs.",
-      "stargazerCount": 357,
+      "stargazerCount": 358,
       "forkCount": 21,
       "primaryLanguage": {
         "name": "Kotlin",
         "color": "#A97BFF"
       },
       "pushedAt": "2026-11-02T20:06:01Z",
-      "updatedAt": "2026-12-25T19:52:43Z",
+      "updatedAt": "2026-12-26T08:16:21Z",
       "createdAt": "2026-03-15T22:57:51Z",
       "releaseJsonPath": "repos/AndroidCSIDE_ACSIDE.json"
-    },
-    {
-      "nameWithOwner": "esengine/DeepSeek-Reasonix",
-      "repoUrl": "https://github.com/esengine/DeepSeek-Reasonix",
-      "description": "A reliable coding agent for complex software engineering tasks.",
-      "stargazerCount": 35862,
-      "forkCount": 2642,
-      "primaryLanguage": {
-        "name": "Go",
-        "color": "#00ADD8"
-      },
-      "pushedAt": "2026-11-12T08:30:31Z",
-      "updatedAt": "2026-12-25T18:37:01Z",
-      "createdAt": "2026-04-21T08:27:02Z",
-      "releaseJsonPath": "repos/esengine_DeepSeek-Reasonix.json"
     },
     {
       "nameWithOwner": "termux/termux-app",
       "repoUrl": "https://github.com/termux/termux-app",
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-      "stargazerCount": 67883,
-      "forkCount": 8858,
+      "stargazerCount": 67951,
+      "forkCount": 8872,
       "primaryLanguage": {
         "name": "Java",
         "color": "#b07219"
       },
       "pushedAt": "2026-12-19T23:24:42Z",
-      "updatedAt": "2026-12-25T22:12:54Z",
+      "updatedAt": "2026-12-26T17:20:23Z",
       "createdAt": "2015-10-23T09:42:46Z",
       "releaseJsonPath": "repos/termux_termux-app.json"
     },
@@ -67,16 +37,31 @@
       "nameWithOwner": "hanxinhao000/ZeroTermux",
       "repoUrl": "https://github.com/hanxinhao000/ZeroTermux",
       "description": null,
-      "stargazerCount": 3212,
+      "stargazerCount": 3211,
       "forkCount": 249,
       "primaryLanguage": {
         "name": "Java",
         "color": "#b07219"
       },
       "pushedAt": "2026-12-21T02:07:53Z",
-      "updatedAt": "2026-12-25T21:46:16Z",
+      "updatedAt": "2026-12-26T06:18:57Z",
       "createdAt": "2021-06-18T07:29:17Z",
       "releaseJsonPath": "repos/hanxinhao000_ZeroTermux.json"
+    },
+    {
+      "nameWithOwner": "zzgs219G/opencode",
+      "repoUrl": "https://github.com/zzgs219G/opencode",
+      "description": "The open source coding agent.",
+      "stargazerCount": 1,
+      "forkCount": 0,
+      "primaryLanguage": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "pushedAt": "2026-12-24T09:30:54Z",
+      "updatedAt": "2026-12-26T04:44:36Z",
+      "createdAt": "2026-12-24T08:52:28Z",
+      "releaseJsonPath": null
     }
   ]
 }
