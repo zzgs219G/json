@@ -28,28 +28,28 @@
   <a href="#兼容性">兼容性</a> ·
   <a href="docs/README.md">文档</a> ·
   <a href="#贡献者">贡献者</a> ·
-  <a href="https://github.com/saya-ch/dsh-mobile/releases/tag/v0.9.20">更新记录</a> ·
+  <a href="https://github.com/saya-ch/dsh-mobile/releases/tag/v0.9.21">更新记录</a> ·
   <a href="README.en.md">English</a>
 </p>
 
-> DSH Mobile 是 DeepSeek Harness 社区插件，原生 App 目前正式支持 Android；另有 **Windows 客户端（alpha 预览）**，支持 Windows 10 1809+ / 11 x64：[下载安装包](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.7-alpha/dsh-mobile-windows-v0.1.7-alpha-win-x64-setup.exe) · [使用说明](https://github.com/saya-ch/dsh-mobile/blob/main/apps/windows/README.md)。**使用 iPhone 或 iPad？** 可以用 Safari 访问，或[添加到主屏幕作为 Web App（PWA）使用](<#iphone-与-ipad主屏幕-web-apppwa>)，无需下载原生 iOS App。另有可选的 [iPhone 外壳](https://github.com/saya-ch/dsh-mobile/blob/main/docs/IOS_SHELL.md) 与 [HarmonyOS 客户端](https://github.com/saya-ch/dsh-mobile/blob/main/apps/harmony/README.zh-CN.md)（API 20+），仅提供源码预览，不提供安装包。
+> DSH Mobile 是 DeepSeek Harness 社区插件，原生 App 目前正式支持 Android；另有 **Windows 客户端（alpha 预览）**，支持 Windows 10 1809+ / 11 x64：[下载安装包](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.8-alpha/dsh-mobile-windows-v0.1.8-alpha-win-x64-setup.exe) · [使用说明](https://github.com/saya-ch/dsh-mobile/blob/main/apps/windows/README.md)。**使用 iPhone 或 iPad？** 可以用 Safari 访问，或[添加到主屏幕作为 Web App（PWA）使用](<#iphone-与-ipad主屏幕-web-apppwa>)，无需下载原生 iOS App。另有可选的 [iPhone 外壳](https://github.com/saya-ch/dsh-mobile/blob/main/docs/IOS_SHELL.md) 与 [HarmonyOS 客户端](https://github.com/saya-ch/dsh-mobile/blob/main/apps/harmony/README.zh-CN.md)（API 20+），仅提供源码预览，不提供安装包。
 >
-> **当前正式版本：0.9.20**。iroh 正式支持 DSH Mobile 香港中继与自定义中继，新增通道状态角标和组件 0.1.0-alpha.3 一键更新。APNs 推送移至设置子页，通用设置新增「移动访问」分组。改进阅读模式、统计栏和宽表横滑，支持同源 `blob:` 下载及私有路由地址。Agent Team 完工提醒会等待队友结束，主机减少重复读取和 Windows ACL 检查。完整更新记录见 [CHANGELOG.md](CHANGELOG.md)。
+> **当前正式版本：0.9.21**。电脑端的移动页面模块管理移至「移动访问 → 设置」。改善会话切换和页面更新性能，支持已配对客户端同步 iroh 中继列表，修复 Windows 组件安装重试及 TLS、FRP 故障提示。兼容的备份工具可选择备份移动端定制文件。完整更新记录见 [CHANGELOG.md](CHANGELOG.md)。
 >
 > **不知道选哪个远程通道？** 看[按场景的通道选择指南](https://github.com/saya-ch/dsh-mobile/discussions/479)——从「什么都不想配」到「有域名和反向代理」，各档的推荐、代价和平台限制都在里面。
 
 <p align="center">
-  <a href="https://github.com/saya-ch/dsh-mobile/releases/download/android-v0.8.15/dsh-mobile-android-v0.8.15.apk"><img src="https://raw.githubusercontent.com/saya-ch/dsh-mobile/main/assets/brand/app-icon-rounded.svg?v=ecdd13c4e227" alt="DSH Mobile 安卓应用图标" width="64" height="64"></a>
+  <a href="https://github.com/saya-ch/dsh-mobile/releases/download/android-v0.8.16/dsh-mobile-android-v0.8.16.apk"><img src="https://raw.githubusercontent.com/saya-ch/dsh-mobile/main/assets/brand/app-icon-rounded.svg?v=ecdd13c4e227" alt="DSH Mobile 安卓应用图标" width="64" height="64"></a>
   <br>
-  <b>Android App 0.8.15</b>
-  &nbsp;<a href="https://github.com/saya-ch/dsh-mobile/releases/download/android-v0.8.15/dsh-mobile-android-v0.8.15.apk">兼容版</a>
-  · <a href="https://github.com/saya-ch/dsh-mobile/releases/download/android-v0.8.15/dsh-mobile-android-v0.8.15-iroh.apk">64 位完整版</a>
-  · <a href="https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.8.15">版本说明</a>
+  <b>Android App 0.8.16</b>
+  &nbsp;<a href="https://github.com/saya-ch/dsh-mobile/releases/download/android-v0.8.16/dsh-mobile-android-v0.8.16.apk">兼容版</a>
+  · <a href="https://github.com/saya-ch/dsh-mobile/releases/download/android-v0.8.16/dsh-mobile-android-v0.8.16-iroh.apk">64 位完整版</a>
+  · <a href="https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.8.16">版本说明</a>
   <br>
-  <b>Windows 客户端 0.1.7-alpha</b>
-  &nbsp;<a href="https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.7-alpha/dsh-mobile-windows-v0.1.7-alpha-win-x64-setup.exe">下载安装包</a>
+  <b>Windows 客户端 0.1.8-alpha</b>
+  &nbsp;<a href="https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.8-alpha/dsh-mobile-windows-v0.1.8-alpha-win-x64-setup.exe">下载安装包</a>
   · <a href="https://github.com/saya-ch/dsh-mobile/blob/main/apps/windows/README.md">使用说明</a>
-  · <a href="https://github.com/saya-ch/dsh-mobile/releases/tag/windows-v0.1.7-alpha">版本说明</a>
+  · <a href="https://github.com/saya-ch/dsh-mobile/releases/tag/windows-v0.1.8-alpha">版本说明</a>
 </p>
 
 DSH Mobile 是一个 DeepSeek Harness 插件，让手机浏览器或 Android App 通过局域网，或可选的 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理远程通道连接电脑；Android 完整版还支持 iroh 加密直连与中继。手机可以继续使用电脑上的会话、工作区、消息和工具。电脑端分别启停局域网与远程访问、分别管理配对授权；Android App 统一显示已配对电脑。插件不修改 DeepSeek Harness 源码。
@@ -181,13 +181,13 @@ Android 用户可参考 [Android Chrome 网页推送候选功能设置](docs/WEB
 
 Windows 上也可以用 DSH Mobile：[Windows 客户端](https://github.com/saya-ch/dsh-mobile/blob/main/apps/windows/README.md)是一个 WebView2 外壳，通过与 Android 相同的插件认证 HTTPS 页面连接电脑。
 
-**[下载安装包](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.7-alpha/dsh-mobile-windows-v0.1.7-alpha-win-x64-setup.exe)**（49.6 MiB / 52.0 MB）· [SHA-256 校验文件](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.7-alpha/dsh-mobile-windows-v0.1.7-alpha-win-x64-setup.exe.sha256) · [所有版本](https://github.com/saya-ch/dsh-mobile/releases)
+**[下载安装包](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.8-alpha/dsh-mobile-windows-v0.1.8-alpha-win-x64-setup.exe)**· [SHA-256 校验文件](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.8-alpha/dsh-mobile-windows-v0.1.8-alpha-win-x64-setup.exe.sha256) · [所有版本](https://github.com/saya-ch/dsh-mobile/releases)
 
 双击运行，按向导选择安装位置（默认 `%LocalAppData%\Programs\DshMobile`，**不需要管理员权限**），完成后从开始菜单启动。卸载时默认保留 `data\`，已配对电脑和设置不会丢。不需要另外安装 .NET。仅支持 Windows 10 1809+ / Windows 11 的 x64 电脑。
 
-<sub>需要不写注册表、整个文件夹能拷走的场景，可以改用[便携 zip](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.7-alpha/dsh-mobile-windows-v0.1.7-alpha-win-x64.zip)（66.3 MiB / 69.5 MB，[校验文件](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.7-alpha/dsh-mobile-windows-v0.1.7-alpha-win-x64.zip.sha256)）：解压到任意可写目录后运行 `DshMobile.Win.exe`。</sub>
+<sub>需要不写注册表、整个文件夹能拷走的场景，可以改用[便携 zip](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.8-alpha/dsh-mobile-windows-v0.1.8-alpha-win-x64.zip)（[校验文件](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.8-alpha/dsh-mobile-windows-v0.1.8-alpha-win-x64.zip.sha256)）：解压到任意可写目录后运行 `DshMobile.Win.exe`。</sub>
 
-> 该客户端仍是 **alpha 预览**（当前 `0.1.7-alpha`），以预发布形式单独发布，不随插件发布，也不在 npm 包里；插件与 Android App 才是稳定面。它尚未在真实 Windows 机器上完成验收，遇到问题属预期内，反馈时请附 `data\client.log`。
+> 该客户端仍是 **alpha 预览**（当前 `0.1.8-alpha`），以预发布形式单独发布，不随插件发布，也不在 npm 包里；插件与 Android App 才是稳定面。它尚未在真实 Windows 机器上完成验收，遇到问题属预期内，反馈时请附 `data\client.log`。
 
 ## 连接教程
 
@@ -316,6 +316,8 @@ Funnel 的运行组件把公开监听生命周期绑定到父进程和受限控�
 ```
 
 `/mobile` 把需求交给 DSH 对话中的 agent，由它直接修改本机 `$DSH_HOME/mobile-access/` 下的文件，已配对的移动页面会自动检查并应用。改动分两类：界面和交互在 `mobile.css`/`mobile.js`；需要电脑能力时用 `extensions/` 下的扩展，其 `host.mjs` 以本机用户权限在电脑上运行。不修改 DeepSeek Harness 源码。
+
+`package.json` 使用第三方 [dsh.dataDirs v2 协议](https://github.com/xiajiajun516/dsh-data-dirs/blob/main/SPECIFICATION.zh-CN.md)声明默认 `$DSH_HOME/mobile-access` 下可迁移的自定义文件。兼容工具仅应收集 `mobile.css`、`mobile.js`，以及 `extensions/<id>/` 下的 `extension.json`、`host.mjs`、`mobile.js`、`mobile.css` 与 `assets/`。使用文件白名单，不收配对、推送、证书、远程配置、日志或运行状态；声明本身不会执行备份。用户仍需在兼容工具中明确选择导出并检查内容：代码与资源可能含硬编码秘密。扩展的其他依赖、任意状态文件、设备级界面偏好和自定义路径不在默认范围内，需另行审核迁移。恢复到受监视目录后，Host 可能在插件启动或下一次扫描时自动执行，请在复制文件前完成审核，仅恢复可信来源。不要用忽略 `include` 或不支持 v2 的工具导出此目录。
 
 定制需要从 **移动访问的配对入口**进入。直接打开普通 DSH 网页或调整浏览器为手机视口，不等于完成移动配对；文件存在也不代表当前页面已加载。若扩展接口返回 `401`，先核对入口与配对状态，不要开放匿名访问或公开 Cookie、Token。
 
@@ -448,7 +450,7 @@ excludedClientModules:
 | iPhone/iPad Safari 或主屏幕 Web App（PWA） | iOS 日常访问与可选推送 | [用 Safari 配对并添加主屏幕图标](<#iphone-与-ipad主屏幕-web-apppwa>)，无需下载或安装原生 iOS App；具备能力的主屏幕 App 可开启[网页推送](docs/WEB_PUSH.md) |
 | [iPhone 外壳（源码预览）](https://github.com/saya-ch/dsh-mobile/blob/main/docs/IOS_SHELL.md) | 在 Xcode 中构建 **DSH Mobile**（`apps/ios`，scheme 为 `DSHMobilePreview`） | 不提供安装包，真机签名需付费 Apple 开发者计划团队。原生 APNs 可选：已在开发签名构建上验证 Sandbox 投递与点击；Production、TestFlight 与 App Store 构建未验证。项目与指南不随 npm 包发布 |
 | 手机浏览器 | 日常或跨平台访问 | 打开“移动访问”卡片显示的 HTTPS 地址；局域网私有证书可能需要手动确认，公开远程证书不应出现警告。绕过证书警告不等于满足网页推送条件 |
-| [Windows 客户端（alpha 预览）](https://github.com/saya-ch/dsh-mobile/blob/main/apps/windows/README.md) | 在 Windows 电脑上访问 | [下载安装包](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.7-alpha/dsh-mobile-windows-v0.1.7-alpha-win-x64-setup.exe)；WebView2 外壳，配对时固定电脑证书。支持局域网、远程与 iroh 三种入口，与手机使用同一套配对链接。仍是预览版 |
+| [Windows 客户端（alpha 预览）](https://github.com/saya-ch/dsh-mobile/blob/main/apps/windows/README.md) | 在 Windows 电脑上访问 | [下载安装包](https://github.com/saya-ch/dsh-mobile/releases/download/windows-v0.1.8-alpha/dsh-mobile-windows-v0.1.8-alpha-win-x64-setup.exe)；WebView2 外壳，配对时固定电脑证书。支持局域网、远程与 iroh 三种入口，与手机使用同一套配对链接。仍是预览版 |
 
 Android App 只是 Kotlin WebView 薄壳，不内置另一份网页；手机浏览器访问的是同一页面。开发者可在已认证移动地址后追加 `?frontend=stock` 诊断启动与布局行为；该入口跳过专用移动启动改写和模块选择，但仍可能加载客户端移动适配及已认证定制，并非不含插件的对照页。部分 API 操作可能被拒绝，不能代替正常移动入口。详见[皮肤与移动布局](docs/SKIN_COMPATIBILITY.md)。
 
@@ -502,7 +504,7 @@ flowchart LR
 - 移动网关开启时才监听局域网；关闭后 DeepSeek Harness 仍正常在电脑本机运行。
 - 本插件使用 Sentry 收集匿名崩溃与错误信息。上报的是错误堆栈及少量诊断字段（版本、平台、错误类型），发送到 Sentry 的境外服务器。因为没有用户标识，Sentry 上每条 issue 的「受影响用户数」恒为 0——那是「未测量」而不是「无人受影响」，判断优先级请看事件条数与版本。插件不主动采集会话内容、凭据或配对令牌；但错误消息本身除了按上述规则缩减路径与 URL 外不改写，若上游错误信息里含有会话标识或局域网地址，它会随该消息一起上报。
   - 插件端：不使用 Sentry 客户端库，直接组装事件并用 `fetch` 发送，因此上报的字段只有 `src/sentry.ts` 里写的那几个——不采集请求、面包屑、span、设备上下文或任何自动埋点，也不采集性能数据。机器名不上报，不采集局部变量；堆栈里本插件自己的文件只保留包内相对路径（如 `lib/index.mjs`，用来把崩溃对应到发布的源码），其余位置按既有的路径规则缩减（规则只覆盖 home、盘符与 UNC 等会带出账户名的根，其他路径原样保留）。每条上报还带一个 `origin` 标记：故障落在本插件（`plugin`，含装在插件目录内的依赖）、插件目录之外的代码（`host`），还是无法归属（`unknown`，例如只有 Node 内部帧、或栈里没有任何一帧指明模块位置；例外是没有堆栈的本插件 logger 记录，记为 `plugin`）。
-  - Android 与 Windows 客户端（当前 App 为 0.8.15、客户端为 0.1.7-alpha）关闭了截屏、视图层级、交互记录、请求体与性能采样，发送前清除身份标识（含持久安装 ID）、设备信息、主机名与本机路径（系统库等不含账户信息的路径原样保留，完整规则见 SECURITY.md）。
+  - Android 与 Windows 客户端（当前 App 为 0.8.16、客户端为 0.1.8-alpha）关闭了截屏、视图层级、交互记录、请求体与性能采样，发送前清除身份标识（含持久安装 ID）、设备信息、主机名与本机路径（系统库等不含账户信息的路径原样保留，完整规则见 SECURITY.md）。
   - 没有任何客户端上报 `user.ip_address` 字段、用户身份或设备、地理位置数据。局域网地址仍可能作为 URL 的 host 出现在保留下来的端点里——这与上一条说的「错误消息按原样记录」是同一回事。Sentry 服务端会从承载上报的请求地址推导粗略位置——国家，有时到城市——即使项目设置为不存储 IP 地址也会发生；它以 `user.geo` 显示在 issue 页面，不是本仓库任何客户端发送的字段。去掉它只需要一样东西：在 Sentry 项目里配置 Advanced Data Scrubbing 规则（`[Remove] [Anything] from [$user.geo.**]`）。Project Settings → Security & Privacy 里的 “Prevent Storing of IP Addresses” 管的是 `ip_address` 字段本身是否被存储，它并不移除由该地址推导出的地理信息，所以两项互不替代、也不互相需要。该规则无法从本仓库强制，只能在该项目本身维护。
   - 测试运行从不上报。可用 `DSH_MOBILE_SENTRY_DSN=`（空值，设在 DSH 宿主进程环境里）关闭插件端上报；Android 端可用 `CrashReporting.setEnabled(context, false)`（设置页暂无入口），Windows 端可在 `data/settings.json` 中设置 `"CrashReportingEnabled": false`，也可用环境变量 `DSH_MOBILE_SENTRY_DISABLE=1` 临时关闭。客户端侧的开关在下次启动生效。
 

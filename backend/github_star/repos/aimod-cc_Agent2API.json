@@ -2,6 +2,88 @@
   "nameWithOwner": "aimod-cc/Agent2API",
   "releases": [
     {
+      "tagName": "v3.7.7",
+      "publishedAt": "2026-12-27T10:27:12Z",
+      "assets": [
+        {
+          "name": "Agent2API-3.7.7.apk",
+          "size": 6890300,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/Agent2API-3.7.7.apk"
+        },
+        {
+          "name": "Agent2API-3.7.7.apk.sha256",
+          "size": 86,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/Agent2API-3.7.7.apk.sha256"
+        },
+        {
+          "name": "Agent2API-3.7.7.ipa",
+          "size": 4253202,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/Agent2API-3.7.7.ipa"
+        },
+        {
+          "name": "Agent2API-3.7.7.ipa.sha256",
+          "size": 86,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/Agent2API-3.7.7.ipa.sha256"
+        },
+        {
+          "name": "agent2api-server-linux-amd64.tar.gz",
+          "size": 32077822,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/agent2api-server-linux-amd64.tar.gz"
+        },
+        {
+          "name": "agent2api-server-linux-amd64.tar.gz.sha256",
+          "size": 102,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/agent2api-server-linux-amd64.tar.gz.sha256"
+        },
+        {
+          "name": "agent2api-server-linux-arm64.tar.gz",
+          "size": 30326360,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/agent2api-server-linux-arm64.tar.gz"
+        },
+        {
+          "name": "agent2api-server-linux-arm64.tar.gz.sha256",
+          "size": 102,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/agent2api-server-linux-arm64.tar.gz.sha256"
+        },
+        {
+          "name": "agent2api-server-windows-amd64.zip",
+          "size": 30466921,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/agent2api-server-windows-amd64.zip"
+        },
+        {
+          "name": "agent2api-server-windows-amd64.zip.sha256",
+          "size": 102,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/agent2api-server-windows-amd64.zip.sha256"
+        },
+        {
+          "name": "Agent2API_3.7.7_amd64.AppImage",
+          "size": 112409080,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/Agent2API_3.7.7_amd64.AppImage"
+        },
+        {
+          "name": "Agent2API_3.7.7_amd64.deb",
+          "size": 35426028,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/Agent2API_3.7.7_amd64.deb"
+        },
+        {
+          "name": "Agent2API_3.7.7_universal.dmg",
+          "size": 68539447,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/Agent2API_3.7.7_universal.dmg"
+        },
+        {
+          "name": "Agent2API_3.7.7_x64-setup.exe",
+          "size": 25506338,
+          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.7/Agent2API_3.7.7_x64-setup.exe"
+        },
+        {
+          "name": "Source Code (v3.7.7).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/aimod-cc/Agent2API/zipball/v3.7.7",
+          "isSource": true
+        }
+      ]
+    },
+    {
       "tagName": "v3.7.6",
       "publishedAt": "2026-12-26T12:45:08Z",
       "assets": [
@@ -325,88 +407,6 @@
           "name": "Source Code (v3.7.3).zip",
           "size": 0,
           "url": "https://api.github.com/repos/aimod-cc/Agent2API/zipball/v3.7.3",
-          "isSource": true
-        }
-      ]
-    },
-    {
-      "tagName": "v3.7.2",
-      "publishedAt": "2026-12-17T07:19:34Z",
-      "assets": [
-        {
-          "name": "Agent2API-3.7.2.apk",
-          "size": 6765184,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/Agent2API-3.7.2.apk"
-        },
-        {
-          "name": "Agent2API-3.7.2.apk.sha256",
-          "size": 86,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/Agent2API-3.7.2.apk.sha256"
-        },
-        {
-          "name": "Agent2API-3.7.2.ipa",
-          "size": 4128104,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/Agent2API-3.7.2.ipa"
-        },
-        {
-          "name": "Agent2API-3.7.2.ipa.sha256",
-          "size": 86,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/Agent2API-3.7.2.ipa.sha256"
-        },
-        {
-          "name": "agent2api-server-linux-amd64.tar.gz",
-          "size": 30589236,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/agent2api-server-linux-amd64.tar.gz"
-        },
-        {
-          "name": "agent2api-server-linux-amd64.tar.gz.sha256",
-          "size": 102,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/agent2api-server-linux-amd64.tar.gz.sha256"
-        },
-        {
-          "name": "agent2api-server-linux-arm64.tar.gz",
-          "size": 29073845,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/agent2api-server-linux-arm64.tar.gz"
-        },
-        {
-          "name": "agent2api-server-linux-arm64.tar.gz.sha256",
-          "size": 102,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/agent2api-server-linux-arm64.tar.gz.sha256"
-        },
-        {
-          "name": "agent2api-server-windows-amd64.zip",
-          "size": 29046818,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/agent2api-server-windows-amd64.zip"
-        },
-        {
-          "name": "agent2api-server-windows-amd64.zip.sha256",
-          "size": 102,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/agent2api-server-windows-amd64.zip.sha256"
-        },
-        {
-          "name": "Agent2API_3.7.2_amd64.AppImage",
-          "size": 111036920,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/Agent2API_3.7.2_amd64.AppImage"
-        },
-        {
-          "name": "Agent2API_3.7.2_amd64.deb",
-          "size": 33791600,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/Agent2API_3.7.2_amd64.deb"
-        },
-        {
-          "name": "Agent2API_3.7.2_universal.dmg",
-          "size": 64788615,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/Agent2API_3.7.2_universal.dmg"
-        },
-        {
-          "name": "Agent2API_3.7.2_x64-setup.exe",
-          "size": 24725025,
-          "url": "https://github.com/aimod-cc/Agent2API/releases/download/v3.7.2/Agent2API_3.7.2_x64-setup.exe"
-        },
-        {
-          "name": "Source Code (v3.7.2).zip",
-          "size": 0,
-          "url": "https://api.github.com/repos/aimod-cc/Agent2API/zipball/v3.7.2",
           "isSource": true
         }
       ]
