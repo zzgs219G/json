@@ -1,0 +1,595 @@
+{
+  "nameWithOwner": "keenableai/keenable-cli",
+  "releases": [
+    {
+      "tagName": "v0.15.1",
+      "publishedAt": "2026-12-29T11:24:11Z",
+      "assets": [
+        {
+          "name": "dist-manifest.json",
+          "size": 32870,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/dist-manifest.json"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz",
+          "size": 6125055,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz.sha256",
+          "size": 107,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-aarch64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 6568997,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-aarch64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 112,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz",
+          "size": 6668944,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256",
+          "size": 113,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-installer.ps1",
+          "size": 21766,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-installer.ps1"
+        },
+        {
+          "name": "keenable-cli-installer.sh",
+          "size": 57419,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-installer.sh"
+        },
+        {
+          "name": "keenable-cli-npm-package.tar.gz",
+          "size": 46258,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-npm-package.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz",
+          "size": 6373903,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz.sha256",
+          "size": 106,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip",
+          "size": 5810999,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-pc-windows-msvc.zip"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip.sha256",
+          "size": 106,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-pc-windows-msvc.zip.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 6627115,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 111,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz",
+          "size": 6910300,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256",
+          "size": 112,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli.rb",
+          "size": 2658,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/keenable-cli.rb"
+        },
+        {
+          "name": "sha256.sum",
+          "size": 945,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/sha256.sum"
+        },
+        {
+          "name": "source.tar.gz",
+          "size": 648290,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/source.tar.gz"
+        },
+        {
+          "name": "source.tar.gz.sha256",
+          "size": 80,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.1/source.tar.gz.sha256"
+        },
+        {
+          "name": "Source Code (v0.15.1).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/keenableai/keenable-cli/zipball/v0.15.1",
+          "isSource": true
+        }
+      ]
+    },
+    {
+      "tagName": "v0.15.0",
+      "publishedAt": "2026-12-28T15:09:34Z",
+      "assets": [
+        {
+          "name": "dist-manifest.json",
+          "size": 30562,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/dist-manifest.json"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz",
+          "size": 6140446,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz.sha256",
+          "size": 107,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-aarch64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 6589045,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-aarch64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 112,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz",
+          "size": 6682788,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256",
+          "size": 113,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-installer.ps1",
+          "size": 21766,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-installer.ps1"
+        },
+        {
+          "name": "keenable-cli-installer.sh",
+          "size": 57419,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-installer.sh"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz",
+          "size": 6391049,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz.sha256",
+          "size": 106,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip",
+          "size": 5830116,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-pc-windows-msvc.zip"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip.sha256",
+          "size": 106,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-pc-windows-msvc.zip.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 6632266,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 111,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz",
+          "size": 6914576,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256",
+          "size": 112,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli.rb",
+          "size": 2658,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/keenable-cli.rb"
+        },
+        {
+          "name": "sha256.sum",
+          "size": 847,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/sha256.sum"
+        },
+        {
+          "name": "source.tar.gz",
+          "size": 639811,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/source.tar.gz"
+        },
+        {
+          "name": "source.tar.gz.sha256",
+          "size": 80,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.15.0/source.tar.gz.sha256"
+        },
+        {
+          "name": "Source Code (v0.15.0).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/keenableai/keenable-cli/zipball/v0.15.0",
+          "isSource": true
+        }
+      ]
+    },
+    {
+      "tagName": "v0.14.1",
+      "publishedAt": "2026-12-21T11:57:15Z",
+      "assets": [
+        {
+          "name": "dist-manifest.json",
+          "size": 37714,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/dist-manifest.json"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz",
+          "size": 6144413,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz.sha256",
+          "size": 107,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-aarch64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 6563942,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-aarch64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 112,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz",
+          "size": 6682540,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256",
+          "size": 113,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-installer.ps1",
+          "size": 21766,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-installer.ps1"
+        },
+        {
+          "name": "keenable-cli-installer.sh",
+          "size": 57419,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-installer.sh"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz",
+          "size": 6391051,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-x86_64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz.sha256",
+          "size": 106,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-x86_64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip",
+          "size": 5832106,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-x86_64-pc-windows-msvc.zip"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip.sha256",
+          "size": 106,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-x86_64-pc-windows-msvc.zip.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 6640250,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-x86_64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 111,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz",
+          "size": 6925790,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256",
+          "size": 112,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli.rb",
+          "size": 2658,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/keenable-cli.rb"
+        },
+        {
+          "name": "sha256.sum",
+          "size": 847,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/sha256.sum"
+        },
+        {
+          "name": "source.tar.gz",
+          "size": 638580,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/source.tar.gz"
+        },
+        {
+          "name": "source.tar.gz.sha256",
+          "size": 80,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.1/source.tar.gz.sha256"
+        },
+        {
+          "name": "Source Code (v0.14.1).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/keenableai/keenable-cli/zipball/v0.14.1",
+          "isSource": true
+        }
+      ]
+    },
+    {
+      "tagName": "v0.14.0",
+      "publishedAt": "2026-12-20T17:34:00Z",
+      "assets": [
+        {
+          "name": "dist-manifest.json",
+          "size": 37504,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/dist-manifest.json"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz",
+          "size": 6135521,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz.sha256",
+          "size": 108,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-aarch64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 6572396,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-aarch64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 113,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz",
+          "size": 6664876,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256",
+          "size": 114,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-installer.ps1",
+          "size": 21766,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-installer.ps1"
+        },
+        {
+          "name": "keenable-cli-installer.sh",
+          "size": 57419,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-installer.sh"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz",
+          "size": 6379858,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-x86_64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz.sha256",
+          "size": 107,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-x86_64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip",
+          "size": 5805497,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-x86_64-pc-windows-msvc.zip"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip.sha256",
+          "size": 107,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-x86_64-pc-windows-msvc.zip.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 6631388,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-x86_64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 112,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz",
+          "size": 6916632,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256",
+          "size": 113,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli.rb",
+          "size": 2658,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/keenable-cli.rb"
+        },
+        {
+          "name": "sha256.sum",
+          "size": 848,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/sha256.sum"
+        },
+        {
+          "name": "source.tar.gz",
+          "size": 618116,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/source.tar.gz"
+        },
+        {
+          "name": "source.tar.gz.sha256",
+          "size": 81,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.14.0/source.tar.gz.sha256"
+        },
+        {
+          "name": "Source Code (v0.14.0).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/keenableai/keenable-cli/zipball/v0.14.0",
+          "isSource": true
+        }
+      ]
+    },
+    {
+      "tagName": "v0.13.1",
+      "publishedAt": "2026-12-12T14:26:05Z",
+      "assets": [
+        {
+          "name": "dist-manifest.json",
+          "size": 34322,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/dist-manifest.json"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz",
+          "size": 6066601,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-apple-darwin.tar.gz.sha256",
+          "size": 108,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-aarch64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 6519219,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-aarch64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 113,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-aarch64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz",
+          "size": 6609867,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256",
+          "size": 114,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-aarch64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-installer.ps1",
+          "size": 21766,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-installer.ps1"
+        },
+        {
+          "name": "keenable-cli-installer.sh",
+          "size": 57419,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-installer.sh"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz",
+          "size": 6315077,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-x86_64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-apple-darwin.tar.gz.sha256",
+          "size": 107,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-x86_64-apple-darwin.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip",
+          "size": 5766232,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-x86_64-pc-windows-msvc.zip"
+        },
+        {
+          "name": "keenable-cli-x86_64-pc-windows-msvc.zip.sha256",
+          "size": 107,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-x86_64-pc-windows-msvc.zip.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 6569127,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-x86_64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256",
+          "size": 112,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-x86_64-unknown-linux-gnu.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz",
+          "size": 6848878,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256",
+          "size": 113,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli-x86_64-unknown-linux-musl.tar.gz.sha256"
+        },
+        {
+          "name": "keenable-cli.rb",
+          "size": 2658,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/keenable-cli.rb"
+        },
+        {
+          "name": "sha256.sum",
+          "size": 848,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/sha256.sum"
+        },
+        {
+          "name": "source.tar.gz",
+          "size": 582477,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/source.tar.gz"
+        },
+        {
+          "name": "source.tar.gz.sha256",
+          "size": 81,
+          "url": "https://github.com/keenableai/keenable-cli/releases/download/v0.13.1/source.tar.gz.sha256"
+        },
+        {
+          "name": "Source Code (v0.13.1).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/keenableai/keenable-cli/zipball/v0.13.1",
+          "isSource": true
+        }
+      ]
+    }
+  ]
+}

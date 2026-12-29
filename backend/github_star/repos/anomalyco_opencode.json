@@ -2,6 +2,143 @@
   "nameWithOwner": "anomalyco/opencode",
   "releases": [
     {
+      "tagName": "v2.7.0",
+      "publishedAt": "2026-12-29T08:51:22Z",
+      "assets": [
+        {
+          "name": "opencode-darwin-arm64.zip",
+          "size": 115164199,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-darwin-arm64.zip"
+        },
+        {
+          "name": "opencode-darwin-x64-baseline.zip",
+          "size": 115427335,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-darwin-x64-baseline.zip"
+        },
+        {
+          "name": "opencode-darwin-x64.zip",
+          "size": 115427334,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-darwin-x64.zip"
+        },
+        {
+          "name": "opencode-desktop-linux-aarch64.rpm",
+          "size": 166397300,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-aarch64.rpm"
+        },
+        {
+          "name": "opencode-desktop-linux-amd64.deb",
+          "size": 162458444,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-amd64.deb"
+        },
+        {
+          "name": "opencode-desktop-linux-arm64.AppImage",
+          "size": 194619912,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-arm64.AppImage"
+        },
+        {
+          "name": "opencode-desktop-linux-arm64.deb",
+          "size": 149904060,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-arm64.deb"
+        },
+        {
+          "name": "opencode-desktop-linux-x86_64.AppImage",
+          "size": 201902584,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-x86_64.AppImage"
+        },
+        {
+          "name": "opencode-desktop-linux-x86_64.rpm",
+          "size": 172564783,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-linux-x86_64.rpm"
+        },
+        {
+          "name": "opencode-desktop-mac-arm64.dmg",
+          "size": 181792398,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-mac-arm64.dmg"
+        },
+        {
+          "name": "opencode-desktop-mac-arm64.zip",
+          "size": 182172884,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-mac-arm64.zip"
+        },
+        {
+          "name": "opencode-desktop-mac-x64.dmg",
+          "size": 189055947,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-mac-x64.dmg"
+        },
+        {
+          "name": "opencode-desktop-mac-x64.zip",
+          "size": 189394174,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-mac-x64.zip"
+        },
+        {
+          "name": "opencode-desktop-win-arm64.exe",
+          "size": 160432520,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-win-arm64.exe"
+        },
+        {
+          "name": "opencode-desktop-win-x64.exe",
+          "size": 170144136,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-desktop-win-x64.exe"
+        },
+        {
+          "name": "opencode-linux-arm64-musl.tar.gz",
+          "size": 127854234,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-arm64-musl.tar.gz"
+        },
+        {
+          "name": "opencode-linux-arm64.tar.gz",
+          "size": 128954484,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-arm64.tar.gz"
+        },
+        {
+          "name": "opencode-linux-x64-baseline-musl.tar.gz",
+          "size": 130576171,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64-baseline-musl.tar.gz"
+        },
+        {
+          "name": "opencode-linux-x64-baseline.tar.gz",
+          "size": 131118988,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64-baseline.tar.gz"
+        },
+        {
+          "name": "opencode-linux-x64-musl.tar.gz",
+          "size": 130576171,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64-musl.tar.gz"
+        },
+        {
+          "name": "opencode-linux-x64.tar.gz",
+          "size": 131118988,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-linux-x64.tar.gz"
+        },
+        {
+          "name": "opencode-windows-arm64.zip",
+          "size": 125300303,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-windows-arm64.zip"
+        },
+        {
+          "name": "opencode-windows-x64-baseline.zip",
+          "size": 132624139,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-windows-x64-baseline.zip"
+        },
+        {
+          "name": "opencode-windows-x64.zip",
+          "size": 132624136,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/opencode-windows-x64.zip"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 2338,
+          "url": "https://github.com/anomalyco/opencode/releases/download/v2.7.0/SHA256SUMS"
+        },
+        {
+          "name": "Source Code (v2.7.0).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/anomalyco/opencode/zipball/v2.7.0",
+          "isSource": true
+        }
+      ]
+    },
+    {
       "tagName": "cli-rs-v0.1.0-preview.10",
       "publishedAt": "2026-12-26T12:11:03Z",
       "assets": [
@@ -290,48 +427,6 @@
           "name": "Source Code (cli-rs-v0.1.0-preview.8).zip",
           "size": 0,
           "url": "https://api.github.com/repos/anomalyco/opencode/zipball/cli-rs-v0.1.0-preview.8",
-          "isSource": true
-        }
-      ]
-    },
-    {
-      "tagName": "cli-rs-v0.1.0-preview.7",
-      "publishedAt": "2026-12-21T22:27:34Z",
-      "assets": [
-        {
-          "name": "opencode-native-0.1.0-preview.7-aarch64-apple-darwin.tar.gz",
-          "size": 144089507,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.7/opencode-native-0.1.0-preview.7-aarch64-apple-darwin.tar.gz"
-        },
-        {
-          "name": "opencode-native-0.1.0-preview.7-aarch64-unknown-linux-gnu.tar.gz",
-          "size": 158943545,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.7/opencode-native-0.1.0-preview.7-aarch64-unknown-linux-gnu.tar.gz"
-        },
-        {
-          "name": "opencode-native-0.1.0-preview.7-x86_64-apple-darwin.tar.gz",
-          "size": 147404532,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.7/opencode-native-0.1.0-preview.7-x86_64-apple-darwin.tar.gz"
-        },
-        {
-          "name": "opencode-native-0.1.0-preview.7-x86_64-pc-windows-msvc.tar.gz",
-          "size": 167220680,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.7/opencode-native-0.1.0-preview.7-x86_64-pc-windows-msvc.tar.gz"
-        },
-        {
-          "name": "opencode-native-0.1.0-preview.7-x86_64-unknown-linux-gnu.tar.gz",
-          "size": 163328422,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.7/opencode-native-0.1.0-preview.7-x86_64-unknown-linux-gnu.tar.gz"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 640,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.7/SHA256SUMS"
-        },
-        {
-          "name": "Source Code (cli-rs-v0.1.0-preview.7).zip",
-          "size": 0,
-          "url": "https://api.github.com/repos/anomalyco/opencode/zipball/cli-rs-v0.1.0-preview.7",
           "isSource": true
         }
       ]

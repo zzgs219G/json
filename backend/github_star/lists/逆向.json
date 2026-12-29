@@ -1,20 +1,20 @@
 {
   "listName": "逆向",
   "listId": "UL_kwDODDK6tM4AlsRy",
-  "updatedAt": "2026-12-29T09:26:44.350978+08:00",
+  "updatedAt": "2026-12-30T07:00:20.847077+08:00",
   "repos": [
     {
       "nameWithOwner": "luoyesiqiu/dpt-shell",
       "repoUrl": "https://github.com/luoyesiqiu/dpt-shell",
       "description": "An android Dex protection shell implementation",
-      "stargazerCount": 1215,
+      "stargazerCount": 1218,
       "forkCount": 381,
       "primaryLanguage": {
         "name": "Java",
         "color": "#b07219"
       },
-      "pushedAt": "2026-12-20T06:00:25Z",
-      "updatedAt": "2026-12-28T13:01:05Z",
+      "pushedAt": "2026-12-29T22:49:33Z",
+      "updatedAt": "2026-12-29T09:47:37Z",
       "createdAt": "2022-01-10T14:36:46Z",
       "releaseJsonPath": "repos/luoyesiqiu_dpt-shell.json"
     },
@@ -22,14 +22,14 @@
       "nameWithOwner": "iBotPeaches/Apktool",
       "repoUrl": "https://github.com/iBotPeaches/Apktool",
       "description": "A tool for reverse engineering Android apk files",
-      "stargazerCount": 27739,
-      "forkCount": 4324,
+      "stargazerCount": 27750,
+      "forkCount": 4322,
       "primaryLanguage": {
         "name": "Java",
         "color": "#b07219"
       },
       "pushedAt": "2026-12-28T14:10:00Z",
-      "updatedAt": "2026-12-29T00:21:32Z",
+      "updatedAt": "2026-12-29T22:30:26Z",
       "createdAt": "2012-03-19T17:46:53Z",
       "releaseJsonPath": "repos/iBotPeaches_Apktool.json"
     },
@@ -52,16 +52,31 @@
       "nameWithOwner": "google/smali",
       "repoUrl": "https://github.com/google/smali",
       "description": null,
-      "stargazerCount": 416,
+      "stargazerCount": 417,
       "forkCount": 78,
       "primaryLanguage": {
         "name": "Java",
         "color": "#b07219"
       },
       "pushedAt": "2026-12-18T13:01:18Z",
-      "updatedAt": "2026-12-26T04:50:00Z",
+      "updatedAt": "2026-12-29T08:46:48Z",
       "createdAt": "2022-12-09T13:46:08Z",
       "releaseJsonPath": "repos/google_smali.json"
+    },
+    {
+      "nameWithOwner": "tiwe0/runidbg",
+      "repoUrl": "https://github.com/tiwe0/runidbg",
+      "description": "High-performance Android ARM64 .so emulator, zero-copy binary tracer, QuickJS engine, async multi-core RPC & MCP server in pure Rust",
+      "stargazerCount": 204,
+      "forkCount": 77,
+      "primaryLanguage": {
+        "name": "Rust",
+        "color": "#dea584"
+      },
+      "pushedAt": "2026-12-11T08:36:14Z",
+      "updatedAt": "2026-12-29T18:27:24Z",
+      "createdAt": "2026-11-19T11:57:39Z",
+      "releaseJsonPath": "repos/tiwe0_runidbg.json"
     }
   ]
 }
