@@ -92,7 +92,30 @@ jobs:
             git commit -m "🤖 uncheck-payload: sync from artifact-pipeline (v${VER}) [skip ci]"
             # 默认 remote 无凭据，换成带 token 的地址才能推送
             git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-            git push
+            # 与人工/其它 workflow 的直接 push 竞态时先 rebase 再重试（2026-12-30 实测
+            # 18:50 一次 vf58f38261cb3 同步因 remote 已 ahead 被拒，整条 workflow 红）。
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push; then
+                break
+              fi
+              git rebase --abort >/dev/null 2>&1 || true
+              if [ "$attempt" = "3" ]; then
+                echo "❌ 连续 3 次推送失败" >&2
+                exit 1
+              fi
+              sleep 2
+              # 若 rebase 冲突（双方改了同一份 index.json），以远端为准重跑同步
+              git fetch origin main
+              git reset --hard origin/main
+              python3 scripts/uncheck_payload_sync.py
+              git add backend/uncheck
+              if git diff --cached --quiet; then
+                echo "远端已包含本次载荷，无需重复提交"
+                break
+              fi
+              VER=$(python3 -c "import json;print(json.load(open('backend/uncheck/index.json'))['version'])")
+              git commit -m "🤖 uncheck-payload: sync from artifact-pipeline (v${VER}) [skip ci]"
+            done
           else
             echo "载荷无变化，跳过提交"
           fi
