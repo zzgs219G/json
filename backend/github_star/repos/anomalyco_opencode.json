@@ -2,6 +2,63 @@
   "nameWithOwner": "anomalyco/opencode",
   "releases": [
     {
+      "tagName": "cli-rs-v0.1.0-preview.11",
+      "publishedAt": "2026-12-30T21:05:08Z",
+      "assets": [
+        {
+          "name": "opencode-native-0.1.0-preview.11-aarch64-apple-darwin.tar.gz",
+          "size": 145197993,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/opencode-native-0.1.0-preview.11-aarch64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "opencode-native-0.1.0-preview.11-aarch64-pc-windows-msvc.tar.gz",
+          "size": 158361546,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/opencode-native-0.1.0-preview.11-aarch64-pc-windows-msvc.tar.gz"
+        },
+        {
+          "name": "opencode-native-0.1.0-preview.11-aarch64-unknown-linux-gnu.tar.gz",
+          "size": 160037100,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/opencode-native-0.1.0-preview.11-aarch64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "opencode-native-0.1.0-preview.11-aarch64-unknown-linux-musl.tar.gz",
+          "size": 158812034,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/opencode-native-0.1.0-preview.11-aarch64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "opencode-native-0.1.0-preview.11-x86_64-apple-darwin.tar.gz",
+          "size": 148531595,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/opencode-native-0.1.0-preview.11-x86_64-apple-darwin.tar.gz"
+        },
+        {
+          "name": "opencode-native-0.1.0-preview.11-x86_64-pc-windows-msvc.tar.gz",
+          "size": 168414031,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/opencode-native-0.1.0-preview.11-x86_64-pc-windows-msvc.tar.gz"
+        },
+        {
+          "name": "opencode-native-0.1.0-preview.11-x86_64-unknown-linux-gnu.tar.gz",
+          "size": 164432976,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/opencode-native-0.1.0-preview.11-x86_64-unknown-linux-gnu.tar.gz"
+        },
+        {
+          "name": "opencode-native-0.1.0-preview.11-x86_64-unknown-linux-musl.tar.gz",
+          "size": 163732878,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/opencode-native-0.1.0-preview.11-x86_64-unknown-linux-musl.tar.gz"
+        },
+        {
+          "name": "SHA256SUMS",
+          "size": 1040,
+          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.11/SHA256SUMS"
+        },
+        {
+          "name": "Source Code (cli-rs-v0.1.0-preview.11).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/anomalyco/opencode/zipball/cli-rs-v0.1.0-preview.11",
+          "isSource": true
+        }
+      ]
+    },
+    {
       "tagName": "v2.7.0",
       "publishedAt": "2026-12-29T08:51:22Z",
       "assets": [
@@ -385,48 +442,6 @@
           "name": "Source Code (v2.6.7).zip",
           "size": 0,
           "url": "https://api.github.com/repos/anomalyco/opencode/zipball/v2.6.7",
-          "isSource": true
-        }
-      ]
-    },
-    {
-      "tagName": "cli-rs-v0.1.0-preview.8",
-      "publishedAt": "2026-12-22T13:31:20Z",
-      "assets": [
-        {
-          "name": "opencode-native-0.1.0-preview.8-aarch64-apple-darwin.tar.gz",
-          "size": 143533806,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.8/opencode-native-0.1.0-preview.8-aarch64-apple-darwin.tar.gz"
-        },
-        {
-          "name": "opencode-native-0.1.0-preview.8-aarch64-unknown-linux-gnu.tar.gz",
-          "size": 158397322,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.8/opencode-native-0.1.0-preview.8-aarch64-unknown-linux-gnu.tar.gz"
-        },
-        {
-          "name": "opencode-native-0.1.0-preview.8-x86_64-apple-darwin.tar.gz",
-          "size": 146870248,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.8/opencode-native-0.1.0-preview.8-x86_64-apple-darwin.tar.gz"
-        },
-        {
-          "name": "opencode-native-0.1.0-preview.8-x86_64-pc-windows-msvc.tar.gz",
-          "size": 166676743,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.8/opencode-native-0.1.0-preview.8-x86_64-pc-windows-msvc.tar.gz"
-        },
-        {
-          "name": "opencode-native-0.1.0-preview.8-x86_64-unknown-linux-gnu.tar.gz",
-          "size": 162772233,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.8/opencode-native-0.1.0-preview.8-x86_64-unknown-linux-gnu.tar.gz"
-        },
-        {
-          "name": "SHA256SUMS",
-          "size": 640,
-          "url": "https://github.com/anomalyco/opencode/releases/download/cli-rs-v0.1.0-preview.8/SHA256SUMS"
-        },
-        {
-          "name": "Source Code (cli-rs-v0.1.0-preview.8).zip",
-          "size": 0,
-          "url": "https://api.github.com/repos/anomalyco/opencode/zipball/cli-rs-v0.1.0-preview.8",
           "isSource": true
         }
       ]
