@@ -2,6 +2,28 @@
   "nameWithOwner": "iBotPeaches/Apktool",
   "releases": [
     {
+      "tagName": "v3.1.0",
+      "publishedAt": "2026-12-31T17:48:39Z",
+      "assets": [
+        {
+          "name": "apktool_3.1.0.jar",
+          "size": 15544818,
+          "url": "https://github.com/iBotPeaches/Apktool/releases/download/v3.1.0/apktool_3.1.0.jar"
+        },
+        {
+          "name": "apktool_3.1.0.jar.sha256",
+          "size": 84,
+          "url": "https://github.com/iBotPeaches/Apktool/releases/download/v3.1.0/apktool_3.1.0.jar.sha256"
+        },
+        {
+          "name": "Source Code (v3.1.0).zip",
+          "size": 0,
+          "url": "https://api.github.com/repos/iBotPeaches/Apktool/zipball/v3.1.0",
+          "isSource": true
+        }
+      ]
+    },
+    {
       "tagName": "v3.0.3",
       "publishedAt": "2026-07-20T10:37:54Z",
       "assets": [
@@ -65,23 +87,6 @@
           "name": "Source Code (v2.12.1).zip",
           "size": 0,
           "url": "https://api.github.com/repos/iBotPeaches/Apktool/zipball/v2.12.1",
-          "isSource": true
-        }
-      ]
-    },
-    {
-      "tagName": "v2.12.0",
-      "publishedAt": "2025-07-06T11:19:00Z",
-      "assets": [
-        {
-          "name": "apktool_2.12.0.jar",
-          "size": 25925346,
-          "url": "https://github.com/iBotPeaches/Apktool/releases/download/v2.12.0/apktool_2.12.0.jar"
-        },
-        {
-          "name": "Source Code (v2.12.0).zip",
-          "size": 0,
-          "url": "https://api.github.com/repos/iBotPeaches/Apktool/zipball/v2.12.0",
           "isSource": true
         }
       ]
